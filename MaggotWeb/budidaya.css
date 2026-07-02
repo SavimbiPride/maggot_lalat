@@ -1,0 +1,348 @@
+/* ============================================================
+   PAGE 2 — BUDIDAYA (Cultivation Guide)
+   ============================================================ */
+
+/* ── Hero Budidaya ─────────────────────────────── */
+.page-hero {
+  background: var(--gradient-hero);
+  padding: 140px 0 80px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.page-hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 60px;
+  background: white;
+  clip-path: ellipse(55% 100% at 50% 100%);
+}
+
+.page-hero-bg-text {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Playfair Display', serif;
+  font-size: 10rem;
+  font-weight: 700;
+  color: rgba(34,197,94,.05);
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ── Steps Section ─────────────────────────────── */
+.steps-section {
+  background: white;
+}
+
+.steps-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  margin-bottom: 5rem;
+}
+
+.steps-intro-img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xl);
+}
+
+.steps-timeline {
+  position: relative;
+  margin-top: 2rem;
+}
+
+.step-item {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  position: relative;
+}
+
+.step-item:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  top: 60px;
+  left: 29px;
+  width: 2px;
+  height: calc(100% + 1rem);
+  background: linear-gradient(to bottom, var(--green-400), var(--green-200));
+}
+
+.step-num {
+  width: 60px; height: 60px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--gradient-accent);
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 6px 18px rgba(34,197,94,.35);
+  position: relative;
+  z-index: 1;
+}
+
+.step-content {
+  padding-top: .5rem;
+}
+
+.step-content h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: .4rem;
+}
+
+.step-content p {
+  font-size: .9rem;
+  color: var(--gray-600);
+  line-height: 1.65;
+}
+
+/* ── Full Step Cards Grid ──────────────────────── */
+.steps-cards-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.steps-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.step-card {
+  background: white;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--green-100);
+  transition: var(--transition);
+}
+
+.step-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+}
+
+.step-card-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  position: relative;
+}
+
+.step-card-img-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.step-card-img-wrap .step-num-overlay {
+  position: absolute;
+  top: 12px; left: 12px;
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.92);
+  color: var(--green-700);
+  font-weight: 800;
+  font-size: 1.1rem;
+  display: flex; align-items: center; justify-content: center;
+  backdrop-filter: blur(4px);
+}
+
+.step-card-body {
+  padding: 1.5rem;
+}
+
+.step-card-body h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: .5rem;
+}
+
+.step-card-body p {
+  font-size: .875rem;
+  color: var(--gray-600);
+  line-height: 1.65;
+}
+
+.step-card-tags {
+  display: flex;
+  gap: .5rem;
+  flex-wrap: wrap;
+  margin-top: .85rem;
+}
+
+/* ── Benefits Section ──────────────────────────── */
+.benefits-section {
+  background: var(--gradient-section);
+}
+
+.benefits-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+  margin-bottom: 3.5rem;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.benefit-card {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  border: 1px solid var(--green-100);
+  transition: var(--transition);
+}
+
+.benefit-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--green-300);
+}
+
+.benefit-icon {
+  width: 52px; height: 52px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem;
+}
+
+.benefit-icon.eco    { background: #dcfce7; }
+.benefit-icon.eco2   { background: #d1fae5; }
+.benefit-icon.feed   { background: #fef9c3; }
+.benefit-icon.econ   { background: #fce7f3; }
+.benefit-icon.bio    { background: #e0f2fe; }
+.benefit-icon.soil   { background: #fef3c7; }
+
+.benefit-card h4 {
+  font-size: .97rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: .35rem;
+}
+
+.benefit-card p {
+  font-size: .86rem;
+  color: var(--gray-600);
+  line-height: 1.6;
+}
+
+/* ── Info Box ──────────────────────────────────── */
+.info-box {
+  background: var(--gradient-accent);
+  border-radius: var(--radius-xl);
+  padding: 3rem;
+  color: white;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2rem;
+  align-items: center;
+  margin-top: 4rem;
+  box-shadow: var(--shadow-xl);
+}
+
+.info-box h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  margin-bottom: .5rem;
+}
+
+.info-box p {
+  opacity: .9;
+  line-height: 1.7;
+}
+
+.btn-white {
+  background: white;
+  color: var(--green-700) !important;
+  font-weight: 700;
+  box-shadow: 0 4px 16px rgba(0,0,0,.15);
+  white-space: nowrap;
+}
+
+.btn-white:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.2) !important;
+}
+
+/* ── Nutrisi Table ─────────────────────────────── */
+.nutrisi-section {
+  background: white;
+}
+
+.nutrisi-table-wrap {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--green-100);
+  margin-top: 2.5rem;
+}
+
+.nutrisi-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .9rem;
+}
+
+.nutrisi-table thead {
+  background: var(--gradient-accent);
+  color: white;
+}
+
+.nutrisi-table th {
+  padding: 1rem 1.25rem;
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.nutrisi-table td {
+  padding: .9rem 1.25rem;
+  border-bottom: 1px solid var(--green-50);
+  color: var(--gray-700);
+}
+
+.nutrisi-table tbody tr:hover {
+  background: var(--green-50);
+}
+
+.nutrisi-table .highlight-row td {
+  background: var(--green-50);
+  font-weight: 600;
+  color: var(--green-800);
+}
+
+/* Responsive Page 2 */
+@media (max-width: 1024px) {
+  .steps-cards { grid-template-columns: repeat(2, 1fr); }
+  .benefits-header { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .steps-intro   { grid-template-columns: 1fr; }
+  .steps-cards   { grid-template-columns: 1fr; }
+  .benefits-grid { grid-template-columns: 1fr; }
+  .info-box      { grid-template-columns: 1fr; }
+  .page-hero-bg-text { font-size: 5rem; }
+}

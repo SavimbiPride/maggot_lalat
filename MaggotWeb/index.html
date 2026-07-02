@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rumah Hijau — Social Project Budidaya Maggot BSF</title>
+  <meta name="description" content="Rumah Hijau adalah social project yang bergerak di bidang budidaya maggot Black Soldier Fly (BSF) untuk mengolah sampah organik menjadi sumber daya bernilai tinggi." />
+  <meta name="keywords" content="maggot BSF, budidaya maggot, rumah hijau, black soldier fly, pengolahan sampah organik, kompos, pakan ternak" />
+  <meta property="og:title" content="Rumah Hijau — Social Project Budidaya Maggot BSF" />
+  <meta property="og:description" content="Mengubah sampah organik menjadi solusi berkelanjutan bersama Rumah Hijau." />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="budidaya.css" />
+  <link rel="stylesheet" href="dokumentasi.css" />
+  <link rel="stylesheet" href="kontak.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="navbar" id="mainNav" role="navigation" aria-label="Main Navigation">
+    <div class="nav-logo">
+      <div class="nav-logo-icon" aria-hidden="true">🌿</div>
+      <span>Rumah Hijau</span>
+    </div>
+    <ul class="nav-links" id="navLinks" role="menubar">
+      <li role="none"><a href="#" role="menuitem" id="nav-home"    onclick="showPage('home')"       class="active">🏠 Beranda</a></li>
+      <li role="none"><a href="#" role="menuitem" id="nav-budidaya" onclick="showPage('budidaya')">🪲 Budidaya</a></li>
+      <li role="none"><a href="#" role="menuitem" id="nav-dokumen"  onclick="showPage('dokumen')">📸 Dokumentasi</a></li>
+      <li role="none"><a href="#" role="menuitem" id="nav-kontak"   onclick="showPage('kontak')" class="nav-cta">💬 Hubungi Kami</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ============================================================
+       PAGE 1 — HOME / BERANDA
+       ============================================================ -->
+  <div id="page-home" class="page active">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-blob hero-blob-1"></div>
+      <div class="hero-blob hero-blob-2"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <div class="hero-eyebrow animate-fadeInUp">
+              <span>🌱</span> Social Project Indonesia
+            </div>
+            <h1 class="hero-title animate-fadeInUp delay-1" id="hero-heading">
+              Selamat Datang di<br>
+              <span class="highlight">Rumah Hijau</span>
+            </h1>
+            <p class="hero-desc animate-fadeInUp delay-2">
+              Kami mengubah sampah organik menjadi solusi berkelanjutan melalui budidaya <strong>Maggot Black Soldier Fly (BSF)</strong> — menciptakan ekosistem hijau yang berdampak nyata bagi masyarakat dan lingkungan.
+            </p>
+            <div class="hero-btns animate-fadeInUp delay-3">
+              <a href="#" class="btn btn-primary" onclick="showPage('budidaya')" id="btn-hero-budidaya">
+                🪲 Pelajari Budidaya
+              </a>
+              <a href="#" class="btn btn-outline" onclick="showPage('kontak')" id="btn-hero-kontak">
+                💬 Hubungi Kami
+              </a>
+            </div>
+            <div class="hero-stats animate-fadeInUp delay-4">
+              <div class="hero-stat">
+                <div class="hero-stat-num" data-count="500">0+</div>
+                <div class="hero-stat-lbl">Kg Sampah Terolah / Bulan</div>
+              </div>
+              <div class="hero-stat">
+                <div class="hero-stat-num" data-count="150">0+</div>
+                <div class="hero-stat-lbl">Relawan Aktif</div>
+              </div>
+              <div class="hero-stat">
+                <div class="hero-stat-num" data-count="3">0</div>
+                <div class="hero-stat-lbl">Tahun Berjalan</div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual animate-fadeInRight">
+            <div class="hero-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80"
+                alt="Kebun hijau Rumah Hijau — tanaman dan aktivitas pertanian organik"
+                class="hero-img-main"
+                loading="eager"
+              />
+              <div class="hero-badge-float badge-1">
+                <div class="hero-badge-icon">♻️</div>
+                <div class="hero-badge-text">
+                  <strong>Zero Waste</strong>
+                  <span>100% Organik</span>
+                </div>
+              </div>
+              <div class="hero-badge-float badge-2">
+                <div class="hero-badge-icon">🏆</div>
+                <div class="hero-badge-text">
+                  <strong>Penghargaan 2024</strong>
+                  <span>Inovasi Hijau</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item"><span class="marquee-dot"></span> Budidaya Maggot BSF</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Pengolahan Sampah Organik</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Pupuk Kompos Premium</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Pakan Ternak Alami</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Lingkungan Lebih Bersih</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Social Impact</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Ekonomi Sirkular</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Budidaya Maggot BSF</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Pengolahan Sampah Organik</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Pupuk Kompos Premium</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Pakan Ternak Alami</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Lingkungan Lebih Bersih</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Social Impact</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Ekonomi Sirkular</span>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-img-col">
+            <img
+              src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=700&q=80"
+              alt="Tim Rumah Hijau sedang bekerja bersama di ladang"
+              class="about-img-main"
+              loading="lazy"
+            />
+            <img
+              src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=500&q=80"
+              alt="Aktivitas komposting di Rumah Hijau"
+              class="about-img-small"
+              loading="lazy"
+            />
+            <div class="about-badge-stat">
+              <div class="num">2021</div>
+              <div class="lbl">Berdiri Sejak</div>
+            </div>
+          </div>
+          <div class="about-text">
+            <div class="section-tag">🌿 Tentang Kami</div>
+            <h2 class="section-title" id="about-heading">
+              Siapa Itu<br><span>Rumah Hijau?</span>
+            </h2>
+            <p class="section-subtitle">
+              Rumah Hijau adalah komunitas sosial yang berdedikasi untuk menciptakan solusi lingkungan berbasis alam. Kami percaya bahwa setiap individu memiliki kekuatan untuk membuat perubahan nyata melalui tindakan kecil yang konsisten.
+            </p>
+            <div class="about-features">
+              <div class="about-feature">
+                <div class="about-feature-icon">🏡</div>
+                <div>
+                  <h4>Berbasis Komunitas</h4>
+                  <p>Dibangun dari bawah ke atas oleh warga yang peduli lingkungan, bukan perusahaan besar.</p>
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">🔬</div>
+                <div>
+                  <h4>Berbasis Ilmu Pengetahuan</h4>
+                  <p>Setiap metode yang kami terapkan didasarkan pada penelitian ilmiah dan uji coba lapangan.</p>
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">🌍</div>
+                <div>
+                  <h4>Dampak Nyata</h4>
+                  <p>Ribuan kilogram sampah organik telah kami olah menjadi sumber daya bernilai ekonomis.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="section values-section" aria-labelledby="values-heading">
+      <div class="container">
+        <div class="text-center" style="margin-bottom:0;">
+          <div class="section-tag">💚 Visi & Misi</div>
+          <h2 class="section-title" id="values-heading">Nilai-Nilai <span>Kami</span></h2>
+          <p class="section-subtitle">Tiga pilar utama yang menjadi fondasi setiap langkah Rumah Hijau dalam berkarya untuk alam dan masyarakat.</p>
+        </div>
+        <div class="values-grid">
+          <div class="value-card animate-fadeInUp delay-1">
+            <div class="value-icon">🌱</div>
+            <h3>Keberlanjutan</h3>
+            <p>Kami beroperasi dengan prinsip ekonomi sirkular — tidak ada yang terbuang. Setiap sumber daya dimanfaatkan secara optimal untuk menghasilkan nilai baru yang berdampak.</p>
+          </div>
+          <div class="value-card animate-fadeInUp delay-2">
+            <div class="value-icon">🤝</div>
+            <h3>Kebersamaan</h3>
+            <p>Perubahan terbesar terjadi ketika kita bergerak bersama. Kami membuka pintu bagi siapa pun yang ingin belajar, berkontribusi, dan tumbuh bersama komunitas hijau.</p>
+          </div>
+          <div class="value-card animate-fadeInUp delay-3">
+            <div class="value-icon">💡</div>
+            <h3>Inovasi</h3>
+            <p>Kami terus berinovasi dalam menemukan cara-cara baru yang lebih efisien, lebih ramah lingkungan, dan lebih berdampak bagi ekosistem lokal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section" aria-labelledby="team-heading">
+      <div class="container">
+        <div class="text-center">
+          <div class="section-tag">👥 Tim Kami</div>
+          <h2 class="section-title" id="team-heading">Orang-Orang di Balik <span>Rumah Hijau</span></h2>
+          <p class="section-subtitle">Digerakkan oleh semangat dan dedikasi relawan dari berbagai latar belakang untuk tujuan yang satu.</p>
+        </div>
+        <div class="team-grid">
+          <div class="team-card animate-fadeInUp delay-1">
+            <img
+              src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=200&h=200&q=80&fit=crop&crop=face"
+              alt="Foto Budi Santoso — Pendiri & Ketua"
+              class="team-avatar"
+              loading="lazy"
+            />
+            <h4>Budi Santoso</h4>
+            <p>Pendiri & Ketua</p>
+          </div>
+          <div class="team-card animate-fadeInUp delay-2">
+            <img
+              src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&h=200&q=80&fit=crop&crop=face"
+              alt="Foto Dewi Rahayu — Koordinator Budidaya"
+              class="team-avatar"
+              loading="lazy"
+            />
+            <h4>Dewi Rahayu</h4>
+            <p>Koordinator Budidaya</p>
+          </div>
+          <div class="team-card animate-fadeInUp delay-3">
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&q=80&fit=crop&crop=face"
+              alt="Foto Andi Prasetyo — Riset & Pengembangan"
+              class="team-avatar"
+              loading="lazy"
+            />
+            <h4>Andi Prasetyo</h4>
+            <p>Riset & Pengembangan</p>
+          </div>
+          <div class="team-card animate-fadeInUp delay-4">
+            <img
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&q=80&fit=crop&crop=face"
+              alt="Foto Sari Wulandari — Humas & Edukasi"
+              class="team-avatar"
+              loading="lazy"
+            />
+            <h4>Sari Wulandari</h4>
+            <p>Humas & Edukasi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners -->
+    <div class="partners-strip">
+      <div class="container">
+        <p class="text-center" style="font-size:.85rem;color:var(--gray-400);font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:1.5rem;">Didukung Oleh</p>
+        <div class="partners-logos">
+          <div class="partner-logo">🏛️ <span>Dinas Lingkungan Hidup</span></div>
+          <div class="partner-logo">🎓 <span>Universitas Setempat</span></div>
+          <div class="partner-logo">🌾 <span>Kelompok Tani Lokal</span></div>
+          <div class="partner-logo">♻️ <span>EcoWarriors ID</span></div>
+          <div class="partner-logo">🌿 <span>Green Future Fund</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <!-- END PAGE HOME -->
+
+  <!-- ============================================================
+       PAGE 2 — BUDIDAYA
+       ============================================================ -->
+  <div id="page-budidaya" class="page">
+
+    <!-- Page Hero -->
+    <div class="page-hero">
+      <div class="page-hero-bg-text" aria-hidden="true">MAGGOT</div>
+      <div class="container" style="position:relative;z-index:1;">
+        <div class="section-tag" style="justify-content:center;">🪲 Panduan Lengkap</div>
+        <h1 class="section-title" style="font-size:clamp(2.2rem,5vw,3.2rem);">Cara Budidaya <span>Maggot BSF</span></h1>
+        <p class="section-subtitle" style="margin:0 auto;max-width:580px;">
+          Pelajari langkah demi langkah cara membudidayakan Black Soldier Fly (Hermetia illucens) dari awal hingga panen, beserta manfaat dan kandungan nutrisinya.
+        </p>
+      </div>
+    </div>
+
+    <!-- Steps Intro -->
+    <section class="section steps-section" aria-labelledby="steps-intro-heading">
+      <div class="container">
+        <div class="steps-intro">
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80"
+              alt="Persiapan media budidaya maggot di kandang BSF"
+              class="steps-intro-img"
+              loading="lazy"
+            />
+          </div>
+          <div>
+            <div class="section-tag">🔬 Pengantar</div>
+            <h2 class="section-title" id="steps-intro-heading">
+              Apa itu <span>Maggot BSF?</span>
+            </h2>
+            <p class="section-subtitle" style="max-width:100%;">
+              <strong>Black Soldier Fly (BSF)</strong> atau <em>Hermetia illucens</em> adalah serangga yang larvanya (maggot) mampu mengurai sampah organik dengan sangat efisien. Dalam 14 hari, seekor larva BSF mampu mengonsumsi lebih dari 200 mg sampah organik per hari.
+            </p>
+            <div class="steps-timeline" style="margin-top:1.5rem;">
+              <div class="step-item">
+                <div class="step-num">1</div>
+                <div class="step-content">
+                  <h3>Persiapan Kandang</h3>
+                  <p>Siapkan kandang bertelur yang gelap, lembab, dan terlindung dari cuaca ekstrem untuk mendukung siklus hidup BSF.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <div class="step-num">2</div>
+                <div class="step-content">
+                  <h3>Pemberian Pakan</h3>
+                  <p>Berikan sampah organik seperti sisa makanan, limbah dapur, dan bahan organik lainnya secara teratur setiap hari.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <div class="step-num">3</div>
+                <div class="step-content">
+                  <h3>Pemanenan Maggot</h3>
+                  <p>Maggot siap panen setelah 14–21 hari. Pisahkan dari media menggunakan sinar cahaya atau mekanisme pemisah otomatis.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <div class="step-num">4</div>
+                <div class="step-content">
+                  <h3>Pengolahan Hasil</h3>
+                  <p>Maggot segar dapat langsung dijual sebagai pakan ternak, atau dikeringkan menjadi tepung maggot berprotein tinggi.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step Cards -->
+        <div class="steps-cards-title">
+          <div class="section-tag">📋 Tahapan Detail</div>
+          <h2 class="section-title">6 Langkah <span>Budidaya Maggot</span></h2>
+        </div>
+
+        <div class="steps-cards">
+          <div class="step-card">
+            <div class="step-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1585543805890-6051f7829f98?w=600&q=80"
+                alt="Menyiapkan wadah dan tempat budidaya maggot"
+                class="step-card-img"
+                loading="lazy"
+              />
+              <div class="step-num-overlay">1</div>
+            </div>
+            <div class="step-card-body">
+              <h3>Persiapan Wadah & Tempat</h3>
+              <p>Gunakan bak plastik atau kayu berukuran 60×40 cm. Pastikan ada saluran drainase dan lubang ventilasi untuk sirkulasi udara yang baik.</p>
+              <div class="step-card-tags">
+                <span class="badge badge-green">🌡️ Suhu 25–35°C</span>
+                <span class="badge badge-green">💧 Kelembaban 70%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80"
+                alt="Telur lalat BSF yang baru diletakkan di media"
+                class="step-card-img"
+                loading="lazy"
+              />
+              <div class="step-num-overlay">2</div>
+            </div>
+            <div class="step-card-body">
+              <h3>Mendapatkan Telur BSF</h3>
+              <p>Tempatkan media bertelur (karton bergelombang) dekat sumber pakan. BSF betina akan bertelur di celah-celah karton dalam 1–3 hari.</p>
+              <div class="step-card-tags">
+                <span class="badge badge-green">🥚 400–600 Telur / Betina</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=600&q=80"
+                alt="Pemberian sampah organik sebagai pakan maggot"
+                class="step-card-img"
+                loading="lazy"
+              />
+              <div class="step-num-overlay">3</div>
+            </div>
+            <div class="step-card-body">
+              <h3>Pemberian Pakan Organik</h3>
+              <p>Berikan sisa sayuran, buah, ampas kedelai, atau kotoran hewan. Hindari daging mentah, garam tinggi, dan bahan kimia berbahaya.</p>
+              <div class="step-card-tags">
+                <span class="badge badge-green">🥬 Sayuran & Buah</span>
+                <span class="badge badge-green">♻️ Sisa Dapur</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=600&q=80"
+                alt="Monitoring pertumbuhan larva maggot"
+                class="step-card-img"
+                loading="lazy"
+              />
+              <div class="step-num-overlay">4</div>
+            </div>
+            <div class="step-card-body">
+              <h3>Monitoring Pertumbuhan</h3>
+              <p>Pantau kelembaban media dan pertumbuhan larva setiap hari. Tambahkan pakan bila media hampir habis. Jaga kebersihan kandang dari hama.</p>
+              <div class="step-card-tags">
+                <span class="badge badge-green">📅 Harian</span>
+                <span class="badge badge-green">🔍 Cek Hama</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1574323347407-f5e1c5a3e83a?w=600&q=80"
+                alt="Proses panen maggot yang sudah siap"
+                class="step-card-img"
+                loading="lazy"
+              />
+              <div class="step-num-overlay">5</div>
+            </div>
+            <div class="step-card-body">
+              <h3>Pemanenan Maggot</h3>
+              <p>Setelah 14–21 hari, larva mencapai tahap pra-pupa dan siap panen. Gunakan cahaya untuk memisahkan maggot dari media secara otomatis.</p>
+              <div class="step-card-tags">
+                <span class="badge badge-green">📦 14–21 Hari</span>
+                <span class="badge badge-green">⚡ Efisien</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?w=600&q=80"
+                alt="Pengolahan pupuk kascing dari sisa media budidaya"
+                class="step-card-img"
+                loading="lazy"
+              />
+              <div class="step-num-overlay">6</div>
+            </div>
+            <div class="step-card-body">
+              <h3>Pengolahan Kascing</h3>
+              <p>Sisa media (kascing/frass) yang ditinggalkan maggot merupakan pupuk organik premium kaya nitrogen dan fosfor untuk tanaman.</p>
+              <div class="step-card-tags">
+                <span class="badge badge-green">🌱 Pupuk Premium</span>
+                <span class="badge badge-green">💰 Bernilai Jual</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section benefits-section" aria-labelledby="benefits-heading">
+      <div class="container">
+        <div class="benefits-header">
+          <div>
+            <div class="section-tag">✨ Manfaat</div>
+            <h2 class="section-title" id="benefits-heading">
+              Fungsi & Manfaat<br><span>Budidaya Maggot</span>
+            </h2>
+            <p class="section-subtitle" style="max-width:100%;">
+              Maggot BSF bukan sekadar serangga biasa — ia adalah mesin biologis yang mengubah masalah limbah menjadi sumber daya berharga secara simultan.
+            </p>
+          </div>
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600&q=80"
+              alt="Hasil panen maggot segar yang siap dijual"
+              style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-xl);box-shadow:var(--shadow-xl);"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon eco">♻️</div>
+            <div>
+              <h4>Mengurai Sampah Organik</h4>
+              <p>1 kg maggot mampu mengurai 2–5 kg sampah organik per hari. Mengurangi volume sampah di TPA secara drastis dan cepat.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon feed">🐟</div>
+            <div>
+              <h4>Pakan Ternak Berkualitas Tinggi</h4>
+              <p>Mengandung protein 40–45%, lemak 25–30%, dan berbagai asam amino esensial. Cocok untuk ikan, unggas, dan udang.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon eco2">🌱</div>
+            <div>
+              <h4>Pupuk Kascing Premium</h4>
+              <p>Sisa metabolisme maggot (kascing) kaya nitrogen, fosfor, kalium — meningkatkan kesuburan tanah dan hasil panen secara organik.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon econ">💰</div>
+            <div>
+              <h4>Peluang Ekonomi Masyarakat</h4>
+              <p>Budidaya maggot skala rumahan dapat menghasilkan pendapatan tambahan Rp 1–5 juta per bulan dengan investasi minimal.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon bio">🧫</div>
+            <div>
+              <h4>Antimikroba Alami</h4>
+              <p>Maggot BSF mengandung senyawa antimikroba lauric acid yang memiliki potensi sebagai bahan farmasi dan antibiotik alami.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon soil">🌍</div>
+            <div>
+              <h4>Reduksi Emisi Gas Rumah Kaca</h4>
+              <p>Mengurangi pembusukan sampah di TPA yang menghasilkan gas metana — salah satu gas rumah kaca paling berbahaya.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Info Box CTA -->
+        <div class="info-box">
+          <div>
+            <h3>Siap Mulai Budidaya Sendiri?</h3>
+            <p>Tim Rumah Hijau siap membimbing Anda dari nol. Daftar workshop bulanan kami dan dapatkan starter kit maggot secara gratis.</p>
+          </div>
+          <a href="#" class="btn btn-white" onclick="showPage('kontak')" id="btn-budidaya-daftar">📋 Daftar Workshop</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nutrisi Table -->
+    <section class="section nutrisi-section" aria-labelledby="nutrisi-heading">
+      <div class="container">
+        <div class="text-center">
+          <div class="section-tag">🔬 Kandungan Nutrisi</div>
+          <h2 class="section-title" id="nutrisi-heading">Analisis Nutrisi <span>Maggot BSF</span></h2>
+          <p class="section-subtitle">Perbandingan kandungan nutrisi maggot BSF dibandingkan sumber protein lainnya.</p>
+        </div>
+        <div class="nutrisi-table-wrap">
+          <table class="nutrisi-table" aria-label="Tabel kandungan nutrisi maggot BSF">
+            <thead>
+              <tr>
+                <th>Sumber Protein</th>
+                <th>Protein (%)</th>
+                <th>Lemak (%)</th>
+                <th>Serat Kasar (%)</th>
+                <th>Abu (%)</th>
+                <th>Kadar Air (%)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td>🪲 Maggot BSF (Segar)</td>
+                <td>42,1</td>
+                <td>29,4</td>
+                <td>3,2</td>
+                <td>7,8</td>
+                <td>75,2</td>
+              </tr>
+              <tr class="highlight-row">
+                <td>🪲 Tepung Maggot BSF</td>
+                <td>44,3</td>
+                <td>31,2</td>
+                <td>8,1</td>
+                <td>15,4</td>
+                <td>8,6</td>
+              </tr>
+              <tr>
+                <td>🐟 Tepung Ikan</td>
+                <td>60–72</td>
+                <td>8–12</td>
+                <td>—</td>
+                <td>15–25</td>
+                <td>6–10</td>
+              </tr>
+              <tr>
+                <td>🌾 Bungkil Kedelai</td>
+                <td>44–48</td>
+                <td>1–2</td>
+                <td>5–7</td>
+                <td>6–7</td>
+                <td>10–13</td>
+              </tr>
+              <tr>
+                <td>🐛 Ulat Hongkong</td>
+                <td>48–52</td>
+                <td>28–35</td>
+                <td>5–6</td>
+                <td>3–4</td>
+                <td>60–65</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </div>
+  <!-- END PAGE BUDIDAYA -->
+
+  <!-- ============================================================
+       PAGE 3 — DOKUMENTASI
+       ============================================================ -->
+  <div id="page-dokumen" class="page">
+
+    <!-- Page Hero -->
+    <div class="page-hero">
+      <div class="page-hero-bg-text" aria-hidden="true">FOTO</div>
+      <div class="container" style="position:relative;z-index:1;">
+        <div class="section-tag" style="justify-content:center;">📸 Galeri & Review</div>
+        <h1 class="section-title" style="font-size:clamp(2.2rem,5vw,3.2rem);">Dokumentasi <span>Kegiatan Kami</span></h1>
+        <p class="section-subtitle" style="margin:0 auto;max-width:580px;">
+          Lihat langsung aksi nyata Rumah Hijau melalui foto, video, dan testimoni dari para pengunjung serta peserta program kami.
+        </p>
+      </div>
+    </div>
+
+    <!-- Dokumen Stats -->
+    <div class="dokumen-stats" aria-label="Statistik kegiatan">
+      <div class="container">
+        <div class="dokumen-stats-grid">
+          <div class="dokumen-stat">
+            <div class="dokumen-stat-num">48+</div>
+            <div class="dokumen-stat-lbl">Kegiatan Terdokumentasi</div>
+          </div>
+          <div class="dokumen-stat">
+            <div class="dokumen-stat-num">320+</div>
+            <div class="dokumen-stat-lbl">Peserta Workshop</div>
+          </div>
+          <div class="dokumen-stat">
+            <div class="dokumen-stat-num">4.9</div>
+            <div class="dokumen-stat-lbl">⭐ Rating Rata-rata</div>
+          </div>
+          <div class="dokumen-stat">
+            <div class="dokumen-stat-num">25+</div>
+            <div class="dokumen-stat-lbl">Sekolah / Instansi Berkunjung</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery -->
+    <section class="section gallery-section" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="text-center">
+          <div class="section-tag">🖼️ Galeri Foto</div>
+          <h2 class="section-title" id="gallery-heading">Momen-Momen <span>Berharga Kami</span></h2>
+        </div>
+        <div class="gallery-filter" role="tablist" aria-label="Filter galeri">
+          <button class="filter-btn active" data-filter="all" role="tab" id="filter-all">Semua</button>
+          <button class="filter-btn" data-filter="kegiatan" role="tab" id="filter-kegiatan">Kegiatan</button>
+          <button class="filter-btn" data-filter="budidaya" role="tab" id="filter-budidaya">Budidaya</button>
+          <button class="filter-btn" data-filter="panen" role="tab" id="filter-panen">Panen</button>
+        </div>
+        <div class="gallery-grid" id="galleryGrid" role="list">
+          <div class="gallery-item" data-cat="kegiatan" role="listitem" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1559827291-72ee739d0d9a?w=600&q=80" alt="Workshop budidaya maggot bersama komunitas" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-text">
+                <h4>Workshop Komunitas</h4>
+                <p>Maret 2024</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-cat="budidaya" role="listitem" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80" alt="Proses budidaya maggot di kandang Rumah Hijau" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-text">
+                <h4>Kandang BSF</h4>
+                <p>Februari 2024</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-cat="kegiatan" role="listitem" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&q=80" alt="Tim Rumah Hijau melakukan kegiatan lapangan" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-text">
+                <h4>Kegiatan Lapangan</h4>
+                <p>Januari 2024</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-cat="panen" role="listitem" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=600&q=80" alt="Panen sayuran organik hasil pupuk kascing maggot" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-text">
+                <h4>Panen Organik</h4>
+                <p>Desember 2023</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-cat="kegiatan" role="listitem" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=600&q=80" alt="Edukasi lingkungan untuk siswa sekolah dasar" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-text">
+                <h4>Edukasi Sekolah</h4>
+                <p>November 2023</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-cat="budidaya" role="listitem" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1585543805890-6051f7829f98?w=600&q=80" alt="Media pertumbuhan larva maggot yang sehat" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-text">
+                <h4>Media Pertumbuhan</h4>
+                <p>Oktober 2023</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-cat="panen" role="listitem" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1574323347407-f5e1c5a3e83a?w=600&q=80" alt="Persiapan distribusi hasil panen maggot ke peternak" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-text">
+                <h4>Distribusi Hasil</h4>
+                <p>September 2023</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-cat="kegiatan" role="listitem" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600&q=80" alt="Pameran produk Rumah Hijau di event lingkungan" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-text">
+                <h4>Pameran Produk</h4>
+                <p>Agustus 2023</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-cat="budidaya" role="listitem" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?w=600&q=80" alt="Perbandingan pertumbuhan tanaman dengan pupuk kascing" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-text">
+                <h4>Uji Coba Kascing</h4>
+                <p>Juli 2023</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section reviews-section" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="text-center">
+          <div class="section-tag">⭐ Testimoni</div>
+          <h2 class="section-title" id="reviews-heading">Apa Kata <span>Mereka?</span></h2>
+        </div>
+        <div class="reviews-summary">
+          <div class="rating-box">
+            <div class="rating-big">4.9</div>
+            <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+            <div class="rating-count">Dari 134 ulasan</div>
+            <div class="rating-bars">
+              <div class="rating-bar-row"><span>5 ⭐</span><div class="rating-bar-bg"><div class="rating-bar-fill" style="width:92%"></div></div><span>92%</span></div>
+              <div class="rating-bar-row"><span>4 ⭐</span><div class="rating-bar-bg"><div class="rating-bar-fill" style="width:6%"></div></div><span>6%</span></div>
+              <div class="rating-bar-row"><span>3 ⭐</span><div class="rating-bar-bg"><div class="rating-bar-fill" style="width:2%"></div></div><span>2%</span></div>
+              <div class="rating-bar-row"><span>2 ⭐</span><div class="rating-bar-bg"><div class="rating-bar-fill" style="width:0%"></div></div><span>0%</span></div>
+              <div class="rating-bar-row"><span>1 ⭐</span><div class="rating-bar-bg"><div class="rating-bar-fill" style="width:0%"></div></div><span>0%</span></div>
+            </div>
+          </div>
+          <div class="reviews-grid">
+            <!-- Featured review -->
+            <div class="review-card">
+              <div class="review-quote" aria-hidden="true">❝</div>
+              <div class="review-stars" aria-label="5 bintang">⭐⭐⭐⭐⭐</div>
+              <p class="review-text">"Program Rumah Hijau benar-benar mengubah cara saya memandang sampah. Kunjungan lapangan yang sangat edukatif — tim mereka sabar dan penuh semangat menjelaskan setiap prosesnya. Anak-anak saya pun sangat antusias! Saya bahkan langsung membawa pulang starter kit dan kini sudah berjalan 3 bulan di rumah."</p>
+              <div class="review-author">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&q=80&fit=crop&crop=face" alt="Foto Ibu Ratna Kurnia" class="review-avatar" loading="lazy"/>
+                <div class="review-author-info">
+                  <strong>Ratna Kurnia</strong>
+                  <span>Kunjungan Workshop — April 2024</span>
+                </div>
+                <div class="review-badge"><span class="badge badge-green">✅ Terverifikasi</span></div>
+              </div>
+            </div>
+            <!-- Regular reviews -->
+            <div class="review-card">
+              <div class="review-quote" aria-hidden="true">❝</div>
+              <div class="review-stars" aria-label="5 bintang">⭐⭐⭐⭐⭐</div>
+              <p class="review-text">"Sebagai peternak ikan, maggot dari Rumah Hijau jadi solusi pakan murah dan berkualitas. Pertumbuhan ikan lele saya meningkat 30% dibanding pakan komersial!"</p>
+              <div class="review-author">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&q=80&fit=crop&crop=face" alt="Foto Pak Hendra Gunawan" class="review-avatar" loading="lazy"/>
+                <div class="review-author-info">
+                  <strong>Hendra Gunawan</strong>
+                  <span>Peternak Lele, Bogor</span>
+                </div>
+              </div>
+            </div>
+            <div class="review-card">
+              <div class="review-quote" aria-hidden="true">❝</div>
+              <div class="review-stars" aria-label="5 bintang">⭐⭐⭐⭐⭐</div>
+              <p class="review-text">"Kami membawa rombongan siswa SMP dan pengalaman ini luar biasa! Mereka belajar langsung tentang siklus alam, tanggung jawab lingkungan, dan kewirausahaan hijau."</p>
+              <div class="review-author">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&q=80&fit=crop&crop=face" alt="Foto Bu Mira Handayani" class="review-avatar" loading="lazy"/>
+                <div class="review-author-info">
+                  <strong>Mira Handayani</strong>
+                  <span>Guru SMP, Jakarta Selatan</span>
+                </div>
+              </div>
+            </div>
+            <div class="review-card">
+              <div class="review-quote" aria-hidden="true">❝</div>
+              <div class="review-stars" aria-label="4 bintang">⭐⭐⭐⭐⭐</div>
+              <p class="review-text">"Pupuk kascing dari Rumah Hijau kualitasnya luar biasa. Tanaman cabai dan tomat saya tumbuh subur dan bebas pupuk kimia. Sangat merekomendasikan!"</p>
+              <div class="review-author">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&q=80&fit=crop&crop=face" alt="Foto Pak Agus Suryadi" class="review-avatar" loading="lazy"/>
+                <div class="review-author-info">
+                  <strong>Agus Suryadi</strong>
+                  <span>Petani Organik, Depok</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="section video-section" aria-labelledby="video-heading">
+      <div class="container">
+        <div class="text-center">
+          <div class="section-tag">🎬 Video Dokumentasi</div>
+          <h2 class="section-title" id="video-heading">Tonton Kegiatan <span>Kami</span></h2>
+          <p class="section-subtitle">Rekaman dokumentasi berbagai kegiatan, workshop, dan hasil nyata program Rumah Hijau.</p>
+        </div>
+        <div class="video-grid">
+          <div class="video-card">
+            <div class="video-thumb" onclick="alert('Putar video: Tutorial Budidaya Maggot')">
+              <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80" alt="Thumbnail video tutorial budidaya maggot BSF lengkap" loading="lazy"/>
+              <div class="video-play-btn" aria-label="Putar video"><div class="play-icon">▶</div></div>
+            </div>
+            <div class="video-card-body">
+              <h4>Tutorial Budidaya Maggot BSF Lengkap</h4>
+              <p>📅 15 Maret 2024 · ⏱ 12:45 menit</p>
+            </div>
+          </div>
+          <div class="video-card">
+            <div class="video-thumb" onclick="alert('Putar video: Workshop Komunitas')">
+              <img src="https://images.unsplash.com/photo-1559827291-72ee739d0d9a?w=600&q=80" alt="Thumbnail video workshop komunitas budidaya maggot" loading="lazy"/>
+              <div class="video-play-btn" aria-label="Putar video"><div class="play-icon">▶</div></div>
+            </div>
+            <div class="video-card-body">
+              <h4>Workshop Komunitas — Edisi Spesial 2024</h4>
+              <p>📅 28 Februari 2024 · ⏱ 28:30 menit</p>
+            </div>
+          </div>
+          <div class="video-card">
+            <div class="video-thumb" onclick="alert('Putar video: Hasil Panen & Dampak')">
+              <img src="https://images.unsplash.com/photo-1574323347407-f5e1c5a3e83a?w=600&q=80" alt="Thumbnail video hasil panen dan dampak lingkungan" loading="lazy"/>
+              <div class="video-play-btn" aria-label="Putar video"><div class="play-icon">▶</div></div>
+            </div>
+            <div class="video-card-body">
+              <h4>Hasil Panen & Dampak Lingkungan Nyata</h4>
+              <p>📅 10 Januari 2024 · ⏱ 8:20 menit</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+  <!-- END PAGE DOKUMEN -->
+
+  <!-- ============================================================
+       PAGE 4 — KONTAK
+       ============================================================ -->
+  <div id="page-kontak" class="page">
+
+    <!-- Page Hero -->
+    <div class="page-hero">
+      <div class="page-hero-bg-text" aria-hidden="true">KONTAK</div>
+      <div class="container" style="position:relative;z-index:1;">
+        <div class="section-tag" style="justify-content:center;">💬 Hubungi Kami</div>
+        <h1 class="section-title" style="font-size:clamp(2.2rem,5vw,3.2rem);">Ayo <span>Bergabung & Bertanya</span></h1>
+        <p class="section-subtitle" style="margin:0 auto;max-width:580px;">
+          Punya pertanyaan, ingin bergabung, atau tertarik berkolaborasi? Tim Rumah Hijau siap merespons dalam 1×24 jam.
+        </p>
+      </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Info -->
+          <div class="contact-info">
+            <div class="section-tag">📍 Info Kontak</div>
+            <h2 class="section-title" id="contact-heading" style="font-size:1.8rem;">
+              Temukan <span>Kami</span>
+            </h2>
+            <p style="font-size:.92rem;color:var(--gray-600);margin-bottom:1.5rem;line-height:1.7;">
+              Kami berlokasi di kawasan perumahan hijau yang mudah dijangkau. Kunjungi langsung atau hubungi kami melalui saluran di bawah ini.
+            </p>
+            <div class="contact-info-card">
+              <div class="contact-info-icon">📍</div>
+              <div class="contact-info-text">
+                <h4>Alamat</h4>
+                <p>Jl. Hijau Lestari No. 12, Kelurahan Bambu Apus,<br>Kecamatan Cipayung, Jakarta Timur 13890</p>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon">📞</div>
+              <div class="contact-info-text">
+                <h4>Telepon / WhatsApp</h4>
+                <a href="https://wa.me/6285123456789" target="_blank" rel="noopener">+62 851-2345-6789</a>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon">📧</div>
+              <div class="contact-info-text">
+                <h4>Email</h4>
+                <a href="mailto:hello@rumahhijau.id">hello@rumahhijau.id</a>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon">🕐</div>
+              <div class="contact-info-text">
+                <h4>Jam Operasional</h4>
+                <p>Senin – Sabtu: 08.00 – 17.00 WIB<br>Minggu: 09.00 – 13.00 WIB (Tur Khusus)</p>
+              </div>
+            </div>
+            <!-- Social -->
+            <div class="contact-socials" aria-label="Media sosial Rumah Hijau">
+              <a href="#" class="contact-social-btn instagram" aria-label="Instagram Rumah Hijau">📷</a>
+              <a href="https://wa.me/6285123456789" class="contact-social-btn whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp Rumah Hijau">💬</a>
+              <a href="#" class="contact-social-btn youtube" aria-label="YouTube Rumah Hijau">▶️</a>
+              <a href="#" class="contact-social-btn tiktok" aria-label="TikTok Rumah Hijau">🎵</a>
+            </div>
+            <!-- Map -->
+            <div class="map-box" onclick="window.open('https://maps.google.com/?q=Cipayung,Jakarta+Timur','_blank')" aria-label="Buka peta lokasi Rumah Hijau">
+              <div class="map-box-icon">🗺️</div>
+              <span>Klik untuk Buka Google Maps</span>
+              <span style="font-size:.8rem;color:var(--green-600);">Cipayung, Jakarta Timur</span>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div class="contact-form-wrap">
+            <h3>Kirim Pesan</h3>
+            <p>Isi formulir di bawah ini dan kami akan segera menghubungi Anda.</p>
+            <form id="contactForm" onsubmit="handleFormSubmit(event)" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nama">Nama Lengkap *</label>
+                  <input type="text" id="nama" name="nama" placeholder="Nama Anda" required autocomplete="name"/>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" placeholder="email@anda.com" required autocomplete="email"/>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="whatsapp">No. WhatsApp</label>
+                  <input type="tel" id="whatsapp" name="whatsapp" placeholder="+62 8xx-xxxx-xxxx" autocomplete="tel"/>
+                </div>
+                <div class="form-group">
+                  <label for="kategori">Kategori Pesan</label>
+                  <select id="kategori" name="kategori">
+                    <option value="">Pilih kategori...</option>
+                    <option value="workshop">Daftar Workshop</option>
+                    <option value="kunjungan">Kunjungan Lapangan</option>
+                    <option value="kolaborasi">Kolaborasi / Kemitraan</option>
+                    <option value="starter-kit">Beli Starter Kit</option>
+                    <option value="info">Informasi Umum</option>
+                    <option value="lainnya">Lainnya</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="subjek">Subjek</label>
+                <input type="text" id="subjek" name="subjek" placeholder="Ringkasan pesan Anda"/>
+              </div>
+              <div class="form-group">
+                <label for="pesan">Pesan *</label>
+                <textarea id="pesan" name="pesan" placeholder="Tuliskan pesan, pertanyaan, atau kebutuhan Anda di sini..." required rows="5"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit-btn" id="submitBtn">
+                🚀 Kirim Pesan
+              </button>
+            </form>
+            <div class="form-success" id="formSuccess" aria-live="polite">
+              <div class="form-success-icon">🎉</div>
+              <h3>Pesan Terkirim!</h3>
+              <p>Terima kasih, kami akan menghubungi Anda dalam 1×24 jam.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- WhatsApp CTA -->
+        <div class="whatsapp-cta" role="complementary" aria-label="Chat langsung via WhatsApp">
+          <h3>Butuh Jawaban Cepat?</h3>
+          <p>Chat langsung dengan tim kami di WhatsApp dan dapatkan respons dalam hitungan menit!</p>
+          <a href="https://wa.me/6285123456789?text=Halo%20Rumah%20Hijau%2C%20saya%20ingin%20bertanya%20tentang..." target="_blank" rel="noopener" class="btn-whatsapp">
+            💬 Chat di WhatsApp Sekarang
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="text-center">
+          <div class="section-tag">❓ FAQ</div>
+          <h2 class="section-title" id="faq-heading">Pertanyaan yang <span>Sering Ditanya</span></h2>
+          <p class="section-subtitle">Temukan jawaban atas pertanyaan umum seputar Rumah Hijau dan budidaya maggot BSF.</p>
+        </div>
+        <div class="faq-grid">
+          <div class="faq-visual">
+            <img
+              src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&q=80"
+              alt="Tim Rumah Hijau siap menjawab pertanyaan Anda"
+              class="faq-visual-img"
+              loading="lazy"
+            />
+            <div class="faq-visual-caption">
+              <div class="faq-visual-caption-icon">💡</div>
+              <div>
+                <h4>Tidak Menemukan Jawaban?</h4>
+                <p>Kirim pertanyaan langsung melalui form atau WhatsApp kami.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-list" id="faqList" role="list">
+
+            <div class="faq-item" role="listitem">
+              <div class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+                <span class="faq-question-text">Apa itu Black Soldier Fly (BSF) dan kenapa penting?</span>
+                <span class="faq-chevron" aria-hidden="true">▼</span>
+              </div>
+              <div class="faq-answer" role="region">
+                <div class="faq-answer-inner">
+                  Black Soldier Fly (<em>Hermetia illucens</em>) adalah serangga yang larvanya (maggot) dikenal sebagai pengurai sampah organik paling efisien. Dalam kondisi optimal, 1 kg maggot dapat mengurai 2–5 kg sampah organik per hari. Selain itu, maggot kaya protein (42–45%) dan dapat dijadikan pakan ternak premium, sehingga menciptakan ekonomi sirkular yang nyata.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item" role="listitem">
+              <div class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+                <span class="faq-question-text">Apakah budidaya maggot berbau tidak sedap?</span>
+                <span class="faq-chevron" aria-hidden="true">▼</span>
+              </div>
+              <div class="faq-answer" role="region">
+                <div class="faq-answer-inner">
+                  Dengan manajemen yang tepat, budidaya maggot tidak menimbulkan bau menyengat. Justru maggot BSF memiliki kemampuan mengurangi bau busuk dari sampah organik melalui proses fermentasi yang terjadi selama dekomposisi. Kunci utamanya adalah rasio pemberian pakan yang tepat, menjaga kelembaban media, dan memastikan sirkulasi udara yang baik.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item" role="listitem">
+              <div class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+                <span class="faq-question-text">Berapa biaya untuk memulai budidaya maggot di rumah?</span>
+                <span class="faq-chevron" aria-hidden="true">▼</span>
+              </div>
+              <div class="faq-answer" role="region">
+                <div class="faq-answer-inner">
+                  Budidaya maggot skala rumahan dapat dimulai dengan modal awal Rp 300.000 – Rp 800.000 untuk peralatan dasar (bak, jarring, dsb). Rumah Hijau juga menyediakan <strong>Starter Kit Lengkap</strong> seharga Rp 250.000 yang mencakup panduan, bibit maggot, dan media awal. Peserta workshop mendapatkan starter kit secara gratis!
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item" role="listitem">
+              <div class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+                <span class="faq-question-text">Apakah ada program workshop atau pelatihan reguler?</span>
+                <span class="faq-chevron" aria-hidden="true">▼</span>
+              </div>
+              <div class="faq-answer" role="region">
+                <div class="faq-answer-inner">
+                  Ya! Rumah Hijau menyelenggarakan workshop bulanan setiap hari Sabtu pertama dan ketiga. Workshop mencakup teori, praktik langsung, dan kunjungan kandang. Tersedia juga program <em>in-house training</em> untuk instansi, sekolah, dan komunitas yang ingin mengadakan pelatihan di lokasi mereka sendiri.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item" role="listitem">
+              <div class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+                <span class="faq-question-text">Bagaimana cara menjual hasil panen maggot?</span>
+                <span class="faq-chevron" aria-hidden="true">▼</span>
+              </div>
+              <div class="faq-answer" role="region">
+                <div class="faq-answer-inner">
+                  Rumah Hijau memiliki jaringan pembelian hasil maggot dari anggota komunitas. Harga maggot segar saat ini berkisar Rp 5.000 – 8.000 per kg, sedangkan tepung maggot kering mencapai Rp 15.000 – 25.000 per kg. Kami juga membantu anggota memasarkan produk mereka melalui platform online dan kemitraan dengan peternak lokal.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item" role="listitem">
+              <div class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+                <span class="faq-question-text">Bagaimana cara bergabung sebagai relawan atau anggota?</span>
+                <span class="faq-chevron" aria-hidden="true">▼</span>
+              </div>
+              <div class="faq-answer" role="region">
+                <div class="faq-answer-inner">
+                  Sangat mudah! Cukup isi form kontak di halaman ini atau hubungi kami via WhatsApp. Tim kami akan menghubungi Anda untuk orientasi singkat. Tidak ada biaya pendaftaran — Rumah Hijau terbuka untuk siapa pun yang memiliki semangat untuk berkontribusi pada lingkungan yang lebih baik.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+  <!-- END PAGE KONTAK -->
+
+  <!-- ============================================================
+       FOOTER (shared)
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom:.75rem;">
+            <div class="nav-logo-icon">🌿</div>
+            <span>Rumah Hijau</span>
+          </div>
+          <p>Social project budidaya maggot BSF untuk lingkungan yang lebih bersih dan masyarakat yang lebih sejahtera.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('home')">🏠 Beranda</a></li>
+            <li><a href="#" onclick="showPage('budidaya')">🪲 Cara Budidaya</a></li>
+            <li><a href="#" onclick="showPage('dokumen')">📸 Dokumentasi</a></li>
+            <li><a href="#" onclick="showPage('kontak')">💬 Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Program</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('kontak')">Workshop Bulanan</a></li>
+            <li><a href="#" onclick="showPage('kontak')">Kunjungan Lapangan</a></li>
+            <li><a href="#" onclick="showPage('kontak')">In-House Training</a></li>
+            <li><a href="#" onclick="showPage('kontak')">Starter Kit</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="https://wa.me/6285123456789">📱 +62 851-2345-6789</a></li>
+            <li><a href="mailto:hello@rumahhijau.id">📧 hello@rumahhijau.id</a></li>
+            <li><a href="#">📷 @rumahhijau.id</a></li>
+            <li><a href="#">📍 Jakarta Timur</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 Rumah Hijau. Dibuat dengan 💚 untuk lingkungan yang lebih baik.</span>
+        <div class="footer-socials" aria-label="Media sosial">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="WhatsApp">💬</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+          <a href="#" aria-label="TikTok">🎵</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a
+    href="https://wa.me/6285123456789?text=Halo%20Rumah%20Hijau!"
+    class="float-wa"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat WhatsApp"
+    title="Chat di WhatsApp"
+  >💬</a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Tampilan gambar penuh">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" onclick="closeLightbox()" aria-label="Tutup">✕</button>
+      <img src="" alt="" class="lightbox-img" id="lightboxImg"/>
+      <div class="lightbox-caption">
+        <h4 id="lightboxTitle"></h4>
+        <p id="lightboxDate"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
